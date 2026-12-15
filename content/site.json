@@ -1,0 +1,39 @@
+{
+  "name": "Prime Meridian",
+  "author": "Aoli",
+  "repository": "millionwang202411-hue/primemeridian",
+  "origin": "",
+  "description": "A QUIET PLACE FOR SLOW STORIES",
+  "hero": {
+    "kicker": "SERIAL FICTION",
+    "codes": ["SUN", "NIGHT"],
+    "manifesto": "DAY AFTER DAY",
+    "bottom_left": "SOME STORIES ABOUT YOU",
+    "bottom_center": "A FICTION SITE BY AOLI",
+    "bottom_right": "LOST IN PARALLEL WORLD",
+    "signature": ["WHISPER,", "RECEIVE THE ECHOES."]
+  },
+  "works": [
+    {
+      "slug": "moss",
+      "title": "苔痕",
+      "english_title": "MOSS",
+      "subtitle": "一个关于缓慢生长的故事",
+      "description": "有些东西长得慢，却长得深。像石阶上的苔，像许多年后才说出口的那句话。",
+      "status": "连载",
+      "tags": ["治愈", "慢热", "日常"],
+      "chapters_directory": "chapters"
+    },
+    {
+      "slug": "evening-breeze",
+      "title": "晚风",
+      "english_title": "Evening Breeze",
+      "subtitle": "",
+      "description": "有些话只适合在傍晚说，风一吹，就散了。",
+      "status": "已完结",
+      "tags": [],
+      "format": "single",
+      "source_file": "stories/evening-breeze.md"
+    }
+  ]
+}
