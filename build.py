@@ -51,7 +51,7 @@ def url(path):
 
 def write(path, body, index=True):
     if BASE:
-        body = re.sub(r'(href|src|data-path)="(/(?!/)[^"]*)"', lambda m: m[1] + '="' + BASE + m[2], body)
+        body = re.sub(r'(href|src|data-path)="(/(?!/)[^"]*)"', lambda m: m[1] + '="' + BASE + m[2] + '"', body)
     p = OUT / unquote(path.lstrip('/'))
     if path.endswith('/'):
         p = p / 'index.html'
