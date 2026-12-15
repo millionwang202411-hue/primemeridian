@@ -15,25 +15,14 @@
   },
   "works": [
     {
-      "slug": "moss",
-      "title": "苔痕",
-      "english_title": "MOSS",
-      "subtitle": "一个关于缓慢生长的故事",
-      "description": "有些东西长得慢，却长得深。像石阶上的苔，像许多年后才说出口的那句话。",
-      "status": "连载",
-      "tags": ["治愈", "慢热", "日常"],
-      "chapters_directory": "chapters"
-    },
-    {
-      "slug": "evening-breeze",
-      "title": "晚风",
-      "english_title": "Evening Breeze",
-      "subtitle": "",
-      "description": "有些话只适合在傍晚说，风一吹，就散了。",
+      "slug": "renjia",
+      "title": "任嘉",
+      "english_title": "REN JIA",
+      "subtitle": "因为此刻我独享了你",
+      "description": "她隔着广播室的浅绿色纱窗看他，把最快乐的几秒藏进一整个青春。关于喜欢、错过与终于落下的那个拥抱。",
       "status": "已完结",
-      "tags": [],
-      "format": "single",
-      "source_file": "stories/evening-breeze.md"
+      "tags": ["青春", "暗恋", "短篇"],
+      "chapters_directory": "chapters"
     }
   ]
 }
